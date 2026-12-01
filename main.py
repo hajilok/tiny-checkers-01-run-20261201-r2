@@ -110,7 +110,7 @@ def Q(b,s,a,e,p):
 def D(b,s):
 	o=G(b,s)
 	if len(o)==1:return o[0]
-	g[0]=12000+1400*sum(1 for x in b if x);n[0]=0;t.clear();k.clear();h.clear();w=o[0]
+	g[0]=18000+2100*sum(1 for x in b if x);n[0]=0;t.clear();k.clear();h.clear();w=o[0]
 	try:
 		for d in range(1,40):
 			a=-100000;B=None;O(b,s,o,None,0);f=1
