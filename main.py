@@ -109,10 +109,10 @@ def R(B,s):
 	M=G(B,s)
 	if len(M)==1:return M[0]
 	T_.clear();K.clear();H.clear()
-	L=18000+2100*sum(1 for p in B if p);C_=0;m=M[0];k=(bytes([v+2 for v in B]),s)
+	L=18000+2100*sum(1 for p in B if p);C_=0;m=M[0];k=(bytes([v+2 for v in B]),s);o=B[:]
 	for d in range(1,40):
 		try:F(B,s,d,-10**9,10**9,0)
-		except X:break
+		except X:B[:]=o;break
 		e=T_.get(k)
 		if e and e[3]:m=e[3]
 	return m
